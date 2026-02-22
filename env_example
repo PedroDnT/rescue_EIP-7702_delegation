@@ -1,0 +1,19 @@
+# .env — Rescue Script Configuration
+# Copy this to .env and fill in the values
+
+# Base mainnet RPC (public endpoint or your own Alchemy/Infura key)
+BASE_RPC_URL=https://mainnet.infura.io/v3/YOUR_INFURA_PROJECT_ID
+
+# ⚠️  SECURITY: never commit this file to git
+# Private key of the COMPROMISED wallet (the one with the delegation attack)
+PRIVATE_KEY_EXECUTOR=YOUR_COMPROMISED_WALLET_PRIVATE_KEY    
+
+# Private key of the SPONSOR wallet (funded, uncompromised)
+PRIVATE_KEY_SPONSOR=YOUR_SPONSOR_WALLET_PRIVATE_KEY
+
+# Address where rescued tokens should go (a new, clean wallet)
+RECIPIENT=YOUR_RECIPIENT_WALLET_ADDRESS
+
+# Comma-separated list of token contract addresses to rescue
+# Example (BRETT, SENDIT, etc. — replace with your actual tokens):
+TOKEN_ADDRESSES=0xTokenAddress1,0xTokenAddress2,0xTokenAddress3
